@@ -63,12 +63,12 @@ Caso o taskId não seja encontrado, o retorno será:
 > }
 
 **Tecnologias Utilizadas**
-1. Linguagem de Programação: Java
-1. Framework: Spring Boot
-1. Padrões de Projeto: SOLID
-1. API REST: Implementação de endpoints para integração
-1. Threads: Uso de threads para processamento paralelo
-1. Banco de Dados: Persistência de dados das consultas realizadas
+**1. Linguagem de Programação:** Java
+**1. Framework:** Spring Boot
+**1. Padrões de Projeto:** SOLID
+**1. API REST**: Implementação de endpoints para integração
+**1. Threads:** Uso de threads para processamento paralelo
+**1. Banco de Dados:** Persistência de dados das consultas realizadas
 
 **Considerações Finais**
 * Este projeto, embora simples, demonstra uma série de conhecimentos importantes no desenvolvimento de aplicações Java com Spring Boot, integração com APIs REST, utilização de threads e implementação de padrões de projeto. Sinta-se à vontade para explorar e modificar o código conforme necessário.
